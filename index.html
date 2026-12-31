@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Magno Achados</title>
+</head>
+<body>
+    <header>    <!--menu-->
+        <a href="index.html">
+            <img src="img/logotipo-sem-fundo-400px.webp" alt="Logotipo Magno Achados">   <!--logotipo com link do inicio-->
+        </a>
+        <div class="navbar">
+            <nav>   <!--area de navegacao-->
+                <ul>    <!--lista navegacao-->
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="casa.html">Casa</a></li>
+                    <li><a href="automotivo.html">Automotivo</a></li>
+                    <li><a href="fitness.html">Fitness</a></li>
+                    <li><a href="tecnologia.html">Tecnologia</a></li>
+                    <li><a href="ate-100.html">Até R$100</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>  <!--Conteúdo principal da página-->
+        <section class="destaque">  <!--é o bloco inteiro dos slides-->
+            <div class="slides">    <!--é a "caixa" que guarda todos os slides juntos-->
+                <article class="slide active"> <!--base de todos os slides .active: slide visível agora (trocado via JS)-->
+                    <div class="conteudo">  <!--slide 0 agrupa o (textos e botão) do slide-->
+                        <h1>Magno Achados</h1>
+                        <p>Aqui eu separo os melhores produtos e ofertas úteis da internet por categoria para você achar rápido o que vale a pena.</p>
+                    </div>
+                    <div class="imagem">    <!--agrupa a imagem do slide-->
+                        <img src="img/img-inicial-caixa-sem-fundo-800px.webp" alt="Destaque Magno Achados">
+                    </div>
+                </article>
+
+                <article class="slide"> <!--slide 1-->
+                    <div class="conteudo">
+                        <h2>Soluções inteligentes para o seu lar</h2>
+                        <p>Itens práticos de organização, iluminação e ferramentas.</p>
+                        <a href="casa.html" class="btn-categoria">Ver Casa</a>
+                    </div>
+                    <div class="imagem">
+                        <img src="img/img-produtos-casa-sem-fundo-800px.webp" alt="Casa e Utilidades">
+                    </div>
+                </article>
+
+                <article class="slide"> <!--slide 2-->
+                    <div class="conteudo">
+                        <h2>Cuidado e praticidade para o seu carro</h2>
+                        <p>Estética automotiva, suportes e acessórios essenciais pro dia a dia.</p>
+                        <a href="automotivo.html" class="btn-categoria">Ver Automotivo</a>
+                    </div>
+                    <div class="imagem">
+                        <img src="img/img-produtos-automotivo-sem-fundo-800px.webp" alt="Automotivo">
+                    </div>
+                </article>
+
+                <article class="slide"> <!--slide 3-->
+                    <div class="conteudo">
+                        <h2>Equipamentos e acessórios para evoluir no treino</h2>
+                        <p>Suplementos, garrafas, straps e itens essenciais para a academia.</p>
+                        <a href="fitness.html" class="btn-categoria">Ver Fitness</a>
+                    </div>
+                    <div class="imagem">
+                        <img src="img/img-produtos-fitness-sem-fundo-800px.webp" alt="Fitness e treino">
+                    </div>
+                </article>
+
+                <article class="slide"> <!--slide 4-->
+                    <div class="conteudo">
+                        <h2>Periféricos e gadgets que valem cada centavo</h2>
+                        <p>Fones, mouses, cabos e acessórios bem avaliados para o seu setup.</p>
+                        <a href="tecnologia.html" class="btn-categoria">Ver Tecnologia</a>
+                    </div>
+                    <div class="imagem">
+                        <img src="img/img-inicial-tecnologia-sem-fundo-800px.webp" alt="Tecnologia e Setup">
+                    </div>
+                </article>
+
+                <article class="slide"> <!--slide 5-->
+                    <div class="conteudo">
+                        <h2>Achados de até R$ 100 que surpreendem</h2>
+                        <p>Opções baratas, úteis e bem avaliadas para economizar sem abrir mão da qualidade.</p>
+                        <a href="ate-100.html" class="btn-categoria">Ver Até R$ 100</a>
+                    </div>
+                    <div class="imagem">
+                        <img src="img/img-produtos-baratos-sem-fundo-800px.webp" alt="Produtos até R$ 100">
+                    </div>
+                </article>
+            </div>
+
+            <button class="seta prev" id="prevBtn" aria-label="Slide anterior">&#10094;</button>    <!-- Setas de navegação -->
+            <button class="seta next" id="nextBtn" aria-label="Próximo slide">&#10095;</button> <!--Botões voltar/avançar, IDs pro JS, aria-label= acessibilidade)-->
+
+            <div class="progresso"> <!--Barras de progresso agrupa o indicador visual.-->
+                <div class="barras">    
+                    <span class="barra active"></span> <!--um dos 6 slides (.active = slide visível agora)-->
+                    <span class="barra"></span>
+                    <span class="barra"></span>
+                    <span class="barra"></span>
+                    <span class="barra"></span>
+                    <span class="barra"></span>
+                </div>
+            </div>
+
+            <div class="atalhos">   <!-- Atalhos inferiores -->
+                <button class="atalho active" data-index="0"> <!--cada button com data-index=0 leva direto ao slide correspondente-->
+                    <strong>Início</strong>
+                    <small>Sobre o site</small>
+                </button>
+                <button class="atalho" data-index="1">
+                    <strong>Casa</strong>
+                    <small>Organização e lar</small>
+                </button>
+                <button class="atalho" data-index="2">
+                    <strong>Automotivo</strong>
+                    <small>Estética e acessórios</small>
+                </button>
+                <button class="atalho" data-index="3">
+                    <strong>Fitness</strong>
+                    <small>Academia e rotina</small>
+                </button>
+                <button class="atalho" data-index="4">
+                    <strong>Tecnologia</strong>
+                    <small>Fones, mouses e mais</small>
+                </button>
+                <button class="atalho" data-index="5">
+                    <strong>Até R$ 100</strong>
+                    <small>Economia com qualidade</small>
+                </button>
+            </div>
+        </section>
+        
+    </main>
+</body>
+</html>
