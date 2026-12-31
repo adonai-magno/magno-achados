@@ -1,0 +1,52 @@
+* {     /* Reset básico: tira espaços padrão e facilita o cálculo de tamanho */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {  /* Degradê roxo escuro de fundo, fonte padrão e altura mínima da tela */
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #2b0a4a 0%, #140524 100%);
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+header {    /* Cabeçalho: logotipo na esquerda e menu na direita */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 120px;
+}
+
+header img { /* Logotipo horizontal visível no topo esquerdo */
+    width: 240px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+header img:hover { /* Zoom leve e brilho ao passar o mouse */
+    transform: scale(1.04);
+    filter: brightness(1.12);
+}
+
+.navbar ul {    /* Lista do menu sem bolinhas e em linha */
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {     /* Links do menu com transição suave */
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.navbar a:hover { /* Cor dourada e zoom leve ao passar o mouse */
+    color: #ffb800;
+    transform: scale(1.04);
+}
